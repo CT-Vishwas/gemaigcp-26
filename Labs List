@@ -1,0 +1,74 @@
+Labs List
+Labs on Google Cloud Fundamentals
+1. A Tour of Google Cloud Hands-on Labs
+2. Create a Virtual Machine
+3. Compute Engine: Qwik Start - Windows
+4. VPC Networking Fundamentals
+5. Create and Connect to Cloud SQL for MySQL Resources
+
+1. Get Started with Virtual Private Cloud Networking and Compute Engine
+2. Google Cloud Fundamentals: Getting Started with Cloud Marketplace
+3. Google Cloud Fundamentals: Getting Started with Cloud Storage and Cloud SQL
+4. Hello Cloud Run
+
+
+1. Getting Started with the Agent Studio User Interface
+2. Getting Started with Gen AI Library + Gemini API in Gemini platform
+Getting Started with the Gemini API in Gemini Platform with cURL
+
+
+
+1. Design Prompts in Agent Platform
+2. Safeguarding with Agent Platform Gemini API
+3. Introduction to Gemini Enterprise
+Sentiment ana
+Introduction to Google Chat Apps with Apps Script
+3. Advanced Prompt Architectures
+
+
+1. Build an LLM and RAG-based Chat Application with AlloyDB and Agent Platform
+2. Create a chat and voice FAQ bot with Conversational Agent Playbooks and Data Stores
+3. Get Started with Agent Development Kit (ADK)
+4. Create a Conversational Agent Playbook that connects to an unstructured data store tool
+5. Build an AI Agent and Configure an MCP Server on Cloud Run
+
+
+1. Prompt Design in Gemini Platform	 
+2. Explore Generative AI in Agent Platform	 
+3. Build Real World AI Applications with Gemini and Imagen	 
+4. Kickstarting Application Development with Gemini Code Assist	 
+5. Develop with Gemini 3: Multimodal, Thinking, and Tools	
+ 	 
+6. Use Model Context Protocol (MCP) Tools with ADK Agents	
+7. Develop an App with the Gemini API in Gemini Enterprise Agent Platform	
+8. Build and Deploy an Agent with Agent Engine in Agent Platform	
+9. Empower ADK agents with tools	
+10. Build Multi-Agent Systems with ADK	
+11. Deploy ADK agents to Agent Runtime	
+12. Evaluate ADK agent performance using the Agent Platform Generative AI Evaluation Service
+ 	 
+13. Intro to Grounding with Gemini in Agent Platform	
+14. Introduction to Controlled Generation with the Gemini API
+ 	 
+Protecting Sensitive Data in Gen AI Model Responses	
+Active Shielding with Model Armor	
+Redacting Critical Data with Sensitive Data Protection	
+Explore Generative AI with the Gemini API in Agent Platform: Challenge Lab	
+Enhance Gemini Model Capabilities: Challenge Lab (Retail UseCase)	
+Deploy a BigQuery-enabled Agent to Agent Runtime (Finance UseCase)	
+Use Agent Studio for Healthcare
+Build an End-to-End Data Capture Pipeline using Document AI	
+Automate Data Capture at Scale with Document AI: Challenge Lab	
+Introduction to SQL for BigQuery and Cloud SQL	
+
+
+Courses List
+https://www.skills.google/paths/118/course_templates/536
+https://www.skills.google/paths/118/course_templates/539
+https://www.skills.google/paths/118/course_templates/388
+https://www.skills.google/course_templates/1268?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=106704513
+https://www.skills.google/paths/1951/course_templates/1267
+https://www.skills.google/paths/3546
+
+
+
